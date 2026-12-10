@@ -60,6 +60,8 @@
         return 'Service météo indisponible.';
       case 'API_INDISPONIBLE':
         return 'Service météo temporairement indisponible.';
+      case 'QUOTA_DEPASSE':
+        return 'Trop de recherches aujourd\'hui. Réessayez demain.';
       default:
         return 'Service météo temporairement indisponible.';
     }
