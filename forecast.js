@@ -60,6 +60,8 @@
         return 'Service météo indisponible.';
       case 'API_INDISPONIBLE':
         return 'Service météo temporairement indisponible.';
+      case 'QUOTA_DEPASSE':
+        return 'Trop de recherches aujourd\'hui. Réessayez demain.';
       default:
         return 'Service météo temporairement indisponible.';
     }
@@ -291,6 +293,7 @@
     if (window.MeteoConseils && typeof window.MeteoConseils.chargerConseils === 'function') {
       window.MeteoConseils.chargerConseils(ville);
     }
+
   }
 
   /* --- API publique du fichier (utilisée par search.js d'Ilyes) ---------- */
