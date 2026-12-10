@@ -287,6 +287,13 @@
   function chargerTout(ville) {
     chargerMeteo(ville);
     chargerPrevisions(ville);
+
+    /* Conseils (conseils.js, mon fichier) : alertes, tenue, activité.
+       Appel défensif : si conseils.js n'est pas chargé, la météo reste intacte. */
+    if (window.MeteoConseils && typeof window.MeteoConseils.chargerConseils === 'function') {
+      window.MeteoConseils.chargerConseils(ville);
+    }
+
   }
 
   /* --- API publique du fichier (utilisée par search.js d'Ilyes) ---------- */
